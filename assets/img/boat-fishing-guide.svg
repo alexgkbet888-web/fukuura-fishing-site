@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2200" viewBox="0 0 1600 2200">
+  <defs>
+    <style>
+      .bg{fill:#f4f8ff}.navy{fill:#062b66}.blue{fill:#0a4c99}.teal{fill:#087680}.green{fill:#08765e}.yellow{fill:#ffd84d}.panel{fill:#fff;stroke:#0a3d82;stroke-width:5;rx:22}.soft{fill:#eef6ff;stroke:#8fb7e8;stroke-width:3;rx:18}.title{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:82px;font-weight:900;fill:#fff}.sub{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:34px;font-weight:800;fill:#fff1a6}.h{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:38px;font-weight:900;fill:#062b66}.hw{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:34px;font-weight:900;fill:#fff}.txt{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:27px;font-weight:650;fill:#10233f}.small{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:23px;font-weight:650;fill:#10233f}.label{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:25px;font-weight:900;fill:#062b66}.line{stroke:#10233f;stroke-width:5;stroke-linecap:round;fill:none}.thin{stroke:#49739e;stroke-width:3;stroke-linecap:round;fill:none}.dash{stroke:#49739e;stroke-width:3;stroke-dasharray:10 10;fill:none}.red{fill:#d7473f}.orange{fill:#f3a332}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="2200"/>
+  <rect class="navy" width="1600" height="190"/>
+  <rect x="34" y="30" width="126" height="126" rx="24" class="yellow"/>
+  <text x="97" y="112" text-anchor="middle" style="font-family:Arial;font-size:66px;font-weight:900;fill:#062b66">⚓</text>
+  <text x="190" y="84" class="title">船钓钓法 高清详解</text>
+  <text x="193" y="143" class="sub">东京湾 / 横滨周边常见船钓｜以船宿指定规则为准</text>
+  <text x="1450" y="78" text-anchor="middle" class="hw">船钓</text>
+  <text x="1450" y="125" text-anchor="middle" class="sub">安全优先</text>
+  <path d="M0 190 C200 145,360 245,580 195 C770 160,940 235,1120 198 C1320 160,1450 205,1600 190 L1600 255 L0 255 Z" fill="#d8ecff"/>
+  <path d="M650 205 l150 0 l-38 36 l-150 0 z" fill="#0a3d82"/>
+  <path d="M775 205 l58 -45 l0 45 z" fill="#0a3d82"/>
+  <line x1="850" y1="170" x2="900" y2="225" class="thin"/>
+
+  <rect class="panel" x="40" y="285" width="1520" height="230"/>
+  <rect class="blue" x="40" y="285" width="1520" height="68" rx="20"/>
+  <text x="70" y="331" class="hw">1. 船钓第一原则：船长规则 > 通用参数</text>
+  <text x="80" y="397" class="txt">先确认：目标鱼、集合时间、指定铅号/号数、可用钩数、是否允许路亚、是否需要租竿。</text>
+  <text x="80" y="453" class="txt">铅号换算参考：日本 1号约 3.75g；30号约 112g，40号约 150g，60号约 225g。</text>
+
+  <rect class="panel" x="40" y="555" width="1520" height="585"/>
+  <rect class="teal" x="40" y="555" width="1520" height="68" rx="20"/>
+  <text x="70" y="601" class="hw">2. 常见船钓类型：按目标鱼选择</text>
+  <rect class="soft" x="75" y="655" width="350" height="425"/>
+  <text x="105" y="700" class="h">A. 船小物 / 沙钻</text>
+  <text x="105" y="760" class="small">目标：沙钻、虾虎、杂食底鱼</text>
+  <text x="105" y="815" class="small">竿：1.8-2.4m 轻船竿</text>
+  <text x="105" y="870" class="small">线：PE 0.8-1.2号</text>
+  <text x="105" y="925" class="small">铅：15-30号，按船宿指定</text>
+  <text x="105" y="980" class="small">饵：青虫、岩虫、贝肉</text>
+  <text x="105" y="1035" class="small">操作：触底后轻拖、停顿看竿尖</text>
+  <rect class="soft" x="455" y="655" width="350" height="425"/>
+  <text x="485" y="700" class="h">B. 船钓竹荚 / 小鲭</text>
+  <text x="485" y="760" class="small">目标：竹荚鱼、小鲭鱼、沙丁</text>
+  <text x="485" y="815" class="small">竿：1.8-2.4m 船竿</text>
+  <text x="485" y="870" class="small">线：PE 1.5-2号</text>
+  <text x="485" y="925" class="small">铅/笼：30-60号常见</text>
+  <text x="485" y="980" class="small">饵：撒饵虾、南极虾、鱼皮钩</text>
+  <text x="485" y="1035" class="small">操作：到棚后抖笼、停、等连口</text>
+  <rect class="soft" x="835" y="655" width="350" height="425"/>
+  <text x="865" y="700" class="h">C. 太刀鱼船钓</text>
+  <text x="865" y="760" class="small">目标：太刀鱼</text>
+  <text x="865" y="815" class="small">竿：1.8-2.1m M-H</text>
+  <text x="865" y="870" class="small">线：PE 0.8-1.5号</text>
+  <text x="865" y="925" class="small">铅/天亚：40-80号常见</text>
+  <text x="865" y="980" class="small">饵：沙丁鱼、鲭鱼条、秋刀鱼条</text>
+  <text x="865" y="1035" class="small">操作：慢卷、停顿、轻诱，别猛扬</text>
+  <rect class="soft" x="1215" y="655" width="310" height="425"/>
+  <text x="1245" y="700" class="h">D. 船路亚 / SLJ</text>
+  <text x="1245" y="760" class="small">目标：青物、海鲈、太刀鱼</text>
+  <text x="1245" y="815" class="small">竿：SLJ / Jigging 竿</text>
+  <text x="1245" y="870" class="small">线：PE 0.8-2号</text>
+  <text x="1245" y="925" class="small">铁板：40-150g 看水深流速</text>
+  <text x="1245" y="980" class="small">前导：20-50lb</text>
+  <text x="1245" y="1035" class="small">操作：落底、快抽、慢跳、停顿</text>
+
+  <rect class="panel" x="40" y="1180" width="735" height="450"/>
+  <rect class="blue" x="40" y="1180" width="735" height="68" rx="20"/>
+  <text x="70" y="1226" class="hw">3. 装备清单：别带错</text>
+  <text x="80" y="1290" class="label">必带安全</text><text x="250" y="1290" class="txt">救生衣、防滑鞋、手套、鱼夹、偏光镜。</text>
+  <text x="80" y="1350" class="label">线组工具</text><text x="250" y="1350" class="txt">剪线钳、开口环钳、备用转环、别针。</text>
+  <text x="80" y="1410" class="label">铅/铁板</text><text x="250" y="1410" class="txt">按船宿指定号数，多带相邻规格。</text>
+  <text x="80" y="1470" class="label">饵料</text><text x="250" y="1470" class="txt">虫饵、虾饵、鱼肉条，依目标鱼决定。</text>
+  <text x="80" y="1530" class="label">收纳</text><text x="250" y="1530" class="txt">冰箱、冰块、毛巾、防水袋、晕船药。</text>
+  <text x="80" y="1590" class="small">船上空间小：装备越清楚越安全，不要把岸钓大箱全搬上船。</text>
+
+  <rect class="panel" x="825" y="1180" width="735" height="450"/>
+  <rect class="green" x="825" y="1180" width="735" height="68" rx="20"/>
+  <text x="855" y="1226" class="hw">4. 操作细节：看棚、看底、看线</text>
+  <text x="865" y="1290" class="txt">1. 船长报水深和鱼棚后，先按指示下到目标层。</text>
+  <text x="865" y="1345" class="txt">2. 底钓先确认触底，再离底 10-50cm 防挂。</text>
+  <text x="865" y="1400" class="txt">3. 竹荚/小鲭：到棚后抖撒饵笼，停住等鱼进窝。</text>
+  <text x="865" y="1455" class="txt">4. 太刀鱼：轻诱慢卷，咬口像压竿，别过早抽。</text>
+  <text x="865" y="1510" class="txt">5. 船路亚：先数秒找水层，按流速调整克重。</text>
+  <text x="865" y="1565" class="txt">6. 中鱼后先稳住竿，不要横扫影响旁边钓友。</text>
+
+  <rect class="panel" x="40" y="1670" width="1520" height="335"/>
+  <rect class="teal" x="40" y="1670" width="1520" height="68" rx="20"/>
+  <text x="70" y="1716" class="hw">5. 影响收获权重排序</text>
+  <text x="80" y="1785" class="label">① 船长指定水层 / 底深 30%</text><text x="545" y="1785" class="txt">船钓最怕自己乱猜，先听水深、鱼棚、流速。</text>
+  <text x="80" y="1845" class="label">② 铅号 / 铁板克重 25%</text><text x="545" y="1845" class="txt">太轻到不了位，太重动作死；随流速调整。</text>
+  <text x="80" y="1905" class="label">③ 饵状态 / 钩大小 18%</text><text x="545" y="1905" class="txt">饵要正、钩尖露；小口鱼减钩号，大鱼加线径。</text>
+  <text x="80" y="1965" class="label">④ 诱鱼节奏 17%</text><text x="545" y="1965" class="txt">撒饵、停顿、慢卷、跳底要稳定重复。</text>
+  <text x="80" y="2025" class="label">⑤ 安全和站位 10%</text><text x="545" y="2025" class="txt">安全不稳，操作就乱；船上永远先听船长。</text>
+
+  <rect x="40" y="2090" width="1520" height="80" rx="24" class="navy"/>
+  <text x="800" y="2144" text-anchor="middle" style="font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;font-size:40px;font-weight:900;fill:#ffd84d">船钓口诀：听船长、找水层、配铅重、稳节奏。</text>
+</svg>

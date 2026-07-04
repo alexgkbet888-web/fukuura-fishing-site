@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2200" viewBox="0 0 1600 2200">
+  <defs>
+    <style>
+      .bg{fill:#f4f8ff}.navy{fill:#062b66}.blue{fill:#0a4c99}.green{fill:#08765e}.yellow{fill:#ffd84d}.panel{fill:#fff;stroke:#0a3d82;stroke-width:5;rx:22}.soft{fill:#eef6ff;stroke:#8fb7e8;stroke-width:3;rx:18}.title{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:82px;font-weight:900;fill:#fff}.sub{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:34px;font-weight:800;fill:#fff1a6}.h{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:38px;font-weight:900;fill:#062b66}.hw{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:34px;font-weight:900;fill:#fff}.txt{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:27px;font-weight:650;fill:#10233f}.small{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:23px;font-weight:650;fill:#10233f}.label{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:25px;font-weight:900;fill:#062b66}.line{stroke:#10233f;stroke-width:5;stroke-linecap:round;fill:none}.thin{stroke:#49739e;stroke-width:3;stroke-linecap:round;fill:none}.dash{stroke:#49739e;stroke-width:3;stroke-dasharray:10 10;fill:none}.red{fill:#d7473f}.orange{fill:#f3a332}.star{font-family:Arial,sans-serif;font-size:28px;font-weight:900;fill:#ef2f2f}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="2200"/>
+  <rect class="navy" width="1600" height="190"/>
+  <rect x="34" y="30" width="126" height="126" rx="24" class="yellow"/>
+  <text x="97" y="112" text-anchor="middle" style="font-family:Arial;font-size:70px;font-weight:900;fill:#062b66">◎</text>
+  <text x="190" y="84" class="title">远投半游动阿波 高清详解</text>
+  <text x="193" y="143" class="sub">20-50m 外侧潮线｜固定棚深更稳｜适合有目标水层时</text>
+  <text x="1450" y="78" text-anchor="middle" class="hw">阿波钓法</text>
+  <text x="1450" y="125" text-anchor="middle" class="sub">远投控棚</text>
+  <path d="M0 190 C230 145,420 245,660 195 C890 150,1060 245,1300 195 C1420 170,1510 170,1600 190 L1600 255 L0 255 Z" fill="#d8ecff"/>
+  <path d="M100 232 C410 170,650 170,900 220 C1140 270,1370 235,1510 205" class="dash"/>
+  <text x="420" y="236" class="small">抛过潮线</text>
+  <text x="1030" y="236" class="small">让钓组顺流带回来</text>
+
+  <rect class="panel" x="40" y="285" width="735" height="385"/>
+  <rect class="blue" x="40" y="285" width="735" height="68" rx="20"/>
+  <text x="70" y="331" class="hw">1. 适用场景：先定棚，再远投</text>
+  <text x="80" y="397" class="txt">核心：鱼层已大概知道，用止线结固定最大深度。</text>
+  <text x="80" y="453" class="txt">距离：20-50m，外侧潮线、流边、回游通道。</text>
+  <text x="80" y="509" class="txt">水深：约 3-10m；棚深常从 2-5m 开始试。</text>
+  <text x="80" y="565" class="txt">目标：黑鲷、海鲈、小鲭、竹荚、青物幼鱼。</text>
+  <text x="80" y="621" class="txt">优势：比全游动更好控层，新手更容易看漂。</text>
+
+  <rect class="panel" x="825" y="285" width="735" height="385"/>
+  <rect class="green" x="825" y="285" width="735" height="68" rx="20"/>
+  <text x="855" y="331" class="hw">2. 装备参数（远投阿波）</text>
+  <text x="865" y="397" class="txt">竿：矶竿 1.5-2号，5.0-5.3m，远投更稳。</text>
+  <text x="865" y="453" class="txt">轮：2500-4000 型，线杯出线顺滑。</text>
+  <text x="865" y="509" class="txt">主线：尼龙 2.5-4号；或 PE 0.8-1.2 + 前导。</text>
+  <text x="865" y="565" class="txt">阿波：0.8-1.5号 / 10-20g 远投型，视流速选。</text>
+  <text x="865" y="621" class="txt">子线：氟碳 1.5-3号，1.5-2.5m；钩 4-8号。</text>
+
+  <rect class="panel" x="40" y="710" width="1520" height="545"/>
+  <rect class="blue" x="40" y="710" width="1520" height="68" rx="20"/>
+  <text x="70" y="756" class="hw">3. 线组结构：半游动 = 止线结限制最大棚深</text>
+  <rect class="soft" x="75" y="815" width="690" height="390"/>
+  <text x="105" y="860" class="h">远投半游动标准线组</text>
+  <line x1="185" y1="895" x2="185" y2="1160" class="line"/>
+  <rect x="160" y="920" width="50" height="18" rx="9" class="red"/>
+  <text x="235" y="938" class="small">止线结：决定最大棚深</text>
+  <circle cx="185" cy="975" r="10" fill="#f7cf45"/>
+  <text x="235" y="985" class="small">挡珠：保护阿波不越过止线</text>
+  <ellipse cx="185" cy="1045" rx="32" ry="50" fill="#ef7c35"/>
+  <text x="235" y="1055" class="small">远投阿波：0.8-1.5号 / 10-20g</text>
+  <circle cx="185" cy="1110" r="10" fill="#10233f"/>
+  <text x="235" y="1120" class="small">转环：连接子线，减少扭线</text>
+  <path d="M185 1155 C245 1170,260 1205,220 1238" class="line"/>
+  <text x="410" y="917" class="txt">主线 → 止线结 → 挡珠 → 阿波 →</text>
+  <text x="410" y="973" class="txt">水中/咬铅 → 转环 → 子线 → 钩</text>
+  <text x="410" y="1048" class="txt">棚深算法：止线结到钩 = 目标深度</text>
+  <text x="410" y="1104" class="txt">例：水深 6m，先设 3m；没口再加深。</text>
+  <text x="410" y="1160" class="txt">远投重点：抛投后控线，不让主线大肚。</text>
+
+  <rect class="soft" x="805" y="815" width="720" height="390"/>
+  <text x="835" y="860" class="h">浮力 / 咬铅 / 棚深匹配</text>
+  <text x="845" y="925" class="label">风小流缓：</text><text x="1010" y="925" class="txt">0.5-0.8号，咬铅轻，漂相更灵。</text>
+  <text x="845" y="985" class="label">一般潮流：</text><text x="1010" y="985" class="txt">0.8-1.0号，最通用，先从这里试。</text>
+  <text x="845" y="1045" class="label">远投强流：</text><text x="1010" y="1045" class="txt">1.0-1.5号，配重加大，线要压好。</text>
+  <text x="845" y="1105" class="label">鱼口很轻：</text><text x="1010" y="1105" class="txt">减小咬铅，子线放长，饵自然下摆。</text>
+  <text x="845" y="1165" class="label">挂底碰底：</text><text x="1010" y="1165" class="txt">棚深减 0.5-1m，或改全游动搜索。</text>
+
+  <rect class="panel" x="40" y="1295" width="735" height="440"/>
+  <rect class="blue" x="40" y="1295" width="735" height="68" rx="20"/>
+  <text x="70" y="1341" class="hw">4. 饵与撒饵：远投也要同步</text>
+  <text x="80" y="1405" class="label">南极虾 / 磷虾</text><text x="300" y="1405" class="txt">黑鲷、小鲭、竹荚通用，最先用。</text>
+  <text x="80" y="1465" class="label">青虫短段</text><text x="300" y="1465" class="txt">底层鱼、黑鲷可试，抗小鱼偷饵较好。</text>
+  <text x="80" y="1525" class="label">小虾 / 活虾</text><text x="300" y="1525" class="txt">海鲈、活性高时好，挂牢再远投。</text>
+  <text x="80" y="1585" class="label">撒饵</text><text x="300" y="1585" class="txt">少量多次，打到漂上游 2-5m。</text>
+  <text x="80" y="1645" class="label">同步</text><text x="300" y="1645" class="txt">钩饵要和撒饵同速度、同水层漂过。</text>
+  <text x="80" y="1700" class="small">远投阿波成败：不是饵贵，是“漂、饵、撒饵”同线漂流。</text>
+
+  <rect class="panel" x="825" y="1295" width="735" height="440"/>
+  <rect class="green" x="825" y="1295" width="735" height="68" rx="20"/>
+  <text x="855" y="1341" class="hw">5. 操作流程：按权重执行</text>
+  <text x="865" y="1405" class="txt">1. 先看潮线：选流边，不抛进最乱的水。</text>
+  <text x="865" y="1460" class="txt">2. 设棚：从 2-3m 开始，每次加深 0.5-1m。</text>
+  <text x="865" y="1515" class="txt">3. 抛过目标点，让钓组顺流进入鱼区。</text>
+  <text x="865" y="1570" class="txt">4. 压线：竿尖贴水，收掉大肚线，漂相才清楚。</text>
+  <text x="865" y="1625" class="txt">5. 补撒饵：每 1-3 分钟少量补，保持鱼群。</text>
+  <text x="865" y="1680" class="txt">6. 三漂无口：换棚深、换流线、换饵大小。</text>
+
+  <rect class="panel" x="40" y="1775" width="1520" height="315"/>
+  <rect class="blue" x="40" y="1775" width="1520" height="68" rx="20"/>
+  <text x="70" y="1821" class="hw">6. 影响收获权重排序</text>
+  <text x="80" y="1890" class="label">① 潮线与漂流路线 30%</text><text x="465" y="1890" class="txt">远投阿波先找“饵会被带过去”的线。</text>
+  <text x="80" y="1950" class="label">② 棚深 25%</text><text x="465" y="1950" class="txt">半游动最大优势就是快速固定并微调鱼层。</text>
+  <text x="80" y="2010" class="label">③ 撒饵同步 20%</text><text x="465" y="2010" class="txt">漂走一条线，撒饵也要走同一条线。</text>
+  <text x="80" y="2070" class="label">④ 饵状态与线控 15%</text><text x="465" y="2070" class="txt">饵完整、主线不拖漂，漂相才真实。</text>
+  <rect x="40" y="2115" width="1520" height="70" rx="24" class="navy"/>
+  <text x="800" y="2163" text-anchor="middle" style="font-family:'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;font-size:38px;font-weight:900;fill:#ffd84d">远投半游动：先控棚，再控线；漂和撒饵走同一路线。</text>
+</svg>
